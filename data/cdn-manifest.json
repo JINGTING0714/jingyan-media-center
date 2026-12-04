@@ -2,10 +2,10 @@
   "version": 1,
   "worker": "jingyan-media-cdn",
   "baseURL": "https://jingyan-media-cdn.jingyancdn.workers.dev",
-  "updatedAt": "2026-12-04T10:20:06.646Z",
-  "lastPublishedAt": "2026-12-04T10:20:06.646Z",
-  "lastVersionId": "5cff38b6-e632-4925-b7ee-e787b5a65c36",
-  "lastDeploymentId": "7d5b37e2-5843-4517-b4c4-e2e525c9761a",
+  "updatedAt": "2026-12-04T10:31:54.409Z",
+  "lastPublishedAt": "2026-12-04T10:31:54.409Z",
+  "lastVersionId": "89445c01-dcd4-4c90-bc82-9c53c29a6423",
+  "lastDeploymentId": "b07ef873-9ed2-4f77-bd2d-d2d1333e98e2",
   "assets": {
     "/audio/004-jingyan-test-004-mp3.mp3": {
       "hash": "6e41de8f8e42b9643d7f2a5bcc066aae",
@@ -3854,6 +3854,97 @@
         "path": "image/223-b0972394bd40c7f6d907a00a7696b142.jpeg"
       },
       "addedAt": "2026-12-04T10:19:58.941Z"
+    },
+    "/image/224-img-7407.jpeg": {
+      "hash": "0791366e6748e04e72536df62b73bfa0",
+      "size": 253668,
+      "sha256": "77e797888a55ae82c3981925f21f9b2a28013ce4e6e4e0a21473322933b3ec0e",
+      "type": "image",
+      "mediaId": "image-000224",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/224-img-7407.jpeg"
+      },
+      "addedAt": "2026-12-04T10:30:29.908Z"
+    },
+    "/image/225-img-7408.jpeg": {
+      "hash": "0b411683e1068f745ae11db6b915e5ff",
+      "size": 291772,
+      "sha256": "1c1ec77f24f71ebbe16420cce5030b3193a6d94176611e4a76b9b0adf6683ff4",
+      "type": "image",
+      "mediaId": "image-000225",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/225-img-7408.jpeg"
+      },
+      "addedAt": "2026-12-04T10:30:43.149Z"
+    },
+    "/image/226-img-7410.jpeg": {
+      "hash": "3643f268caab49b1734e8a0b70351f3b",
+      "size": 191533,
+      "sha256": "e991742834dc2e356ed77eb5efeb2f5a35184c23b5ebcf89905370eae17a334b",
+      "type": "image",
+      "mediaId": "image-000226",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/226-img-7410.jpeg"
+      },
+      "addedAt": "2026-12-04T10:30:56.354Z"
+    },
+    "/image/227-img-7411.jpeg": {
+      "hash": "18ade9edef5e91de89c941d64f901828",
+      "size": 331292,
+      "sha256": "b4b8889e9ab83d25b31761447e5c7f6633ff69b3f20fc0bb0a6e0c604c592b36",
+      "type": "image",
+      "mediaId": "image-000227",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/227-img-7411.jpeg"
+      },
+      "addedAt": "2026-12-04T10:31:08.863Z"
+    },
+    "/image/228-img-7412.jpeg": {
+      "hash": "986b6088eb7d6ac76db4bda76a31206c",
+      "size": 247591,
+      "sha256": "76ab7bb6f443fd5f928c94ac9be1c1a0342953ed6981fb31796813dce7211731",
+      "type": "image",
+      "mediaId": "image-000228",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/228-img-7412.jpeg"
+      },
+      "addedAt": "2026-12-04T10:31:22.135Z"
+    },
+    "/image/229-img-7413.jpeg": {
+      "hash": "478816358bd20048643bcf8e395d9808",
+      "size": 279819,
+      "sha256": "bede1b986f33ef06137ffcd281dddde7099f3b31e706bc013d33d6964291475a",
+      "type": "image",
+      "mediaId": "image-000229",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/229-img-7413.jpeg"
+      },
+      "addedAt": "2026-12-04T10:31:34.409Z"
+    },
+    "/image/230-img-7414.jpeg": {
+      "hash": "e0213d4529a871a1e3139d97482cbf97",
+      "size": 326557,
+      "sha256": "ff775df1e537b7c6e61677de6bdf90288e7574ff5fef8227931e42a51a48fc5e",
+      "type": "image",
+      "mediaId": "image-000230",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/230-img-7414.jpeg"
+      },
+      "addedAt": "2026-12-04T10:31:46.965Z"
     }
   }
 }
