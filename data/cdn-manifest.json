@@ -2,10 +2,10 @@
   "version": 1,
   "worker": "jingyan-media-cdn",
   "baseURL": "https://jingyan-media-cdn.jingyancdn.workers.dev",
-  "updatedAt": "2026-12-04T03:29:42.150Z",
-  "lastPublishedAt": "2026-12-04T03:29:42.150Z",
-  "lastVersionId": "b0918625-6df9-4145-9c59-dbd4823be632",
-  "lastDeploymentId": "7a074f54-8521-4d40-a620-72819b309497",
+  "updatedAt": "2026-12-04T03:59:35.275Z",
+  "lastPublishedAt": "2026-12-04T03:59:35.275Z",
+  "lastVersionId": "6351c799-9102-4f3f-9e3d-c3cc471d2946",
+  "lastDeploymentId": "fc3e20a4-4d02-4a9b-ae85-2428f21dc1c9",
   "assets": {
     "/audio/004-jingyan-test-004-mp3.mp3": {
       "hash": "6e41de8f8e42b9643d7f2a5bcc066aae",
@@ -3802,6 +3802,45 @@
         "path": "image/219-img-7375.jpeg"
       },
       "addedAt": "2026-12-04T03:29:34.811Z"
+    },
+    "/image/220-img-7387.jpeg": {
+      "hash": "ee741659defc183b0dba15af655200f1",
+      "size": 169942,
+      "sha256": "0bf46537a9b4f3c6dc0811503711365c4518f0a0a8c4f6002e7efdc3cced845a",
+      "type": "image",
+      "mediaId": "image-000220",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/220-img-7387.jpeg"
+      },
+      "addedAt": "2026-12-04T03:58:59.848Z"
+    },
+    "/image/221-img-7385.jpeg": {
+      "hash": "9cb4691310f764ebf0f828d9b5dd88ce",
+      "size": 248850,
+      "sha256": "0a78bde1fe3ced89ee47e551217fc4c244af7e3561dd4ce64e0a37c046f4b170",
+      "type": "image",
+      "mediaId": "image-000221",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/221-img-7385.jpeg"
+      },
+      "addedAt": "2026-12-04T03:59:13.459Z"
+    },
+    "/image/222-img-7383.jpeg": {
+      "hash": "a5f3605d0861a09189a55dba2a727c6d",
+      "size": 208512,
+      "sha256": "8e0749c428ce504f1f8e82429ead38838100b5efd073cebcfe1d39ebb55eda88",
+      "type": "image",
+      "mediaId": "image-000222",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/222-img-7383.jpeg"
+      },
+      "addedAt": "2026-12-04T03:59:26.162Z"
     }
   }
 }

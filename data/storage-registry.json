@@ -1,7 +1,7 @@
 {
   "version": 1,
   "system": "jingyan-media-center",
-  "updatedAt": "2026-12-04T03:30:06.710Z",
+  "updatedAt": "2026-12-04T03:59:46.914Z",
   "repositories": [
     {
       "id": "image-01",
@@ -14,15 +14,15 @@
       "status": "data/status.json",
       "marker": "data/repository.json",
       "sizeMB": 185.04,
-      "fileCount": 207,
+      "fileCount": 210,
       "firstMediaId": "image-000002",
-      "lastMediaId": "image-000219",
+      "lastMediaId": "image-000222",
       "state": "active",
       "layout": "legacy-flat",
       "bucketSize": null,
       "createdAt": "2026-08-17T05:47:20.260Z",
       "sealedAt": null,
-      "updatedAt": "2026-12-04T03:30:06.710Z",
+      "updatedAt": "2026-12-04T03:59:46.914Z",
       "health": "healthy"
     },
     {
@@ -44,7 +44,7 @@
       "bucketSize": 1000,
       "createdAt": "2026-08-18T05:38:40.219Z",
       "sealedAt": null,
-      "updatedAt": "2026-12-04T03:29:26.203Z",
+      "updatedAt": "2026-12-04T03:59:18.448Z",
       "health": "healthy"
     },
     {
