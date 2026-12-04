@@ -2,10 +2,10 @@
   "version": 1,
   "worker": "jingyan-media-cdn",
   "baseURL": "https://jingyan-media-cdn.jingyancdn.workers.dev",
-  "updatedAt": "2026-12-03T11:36:42.100Z",
-  "lastPublishedAt": "2026-12-03T11:36:42.100Z",
-  "lastVersionId": "259a4c38-447b-405e-a4d8-729ca9e73f15",
-  "lastDeploymentId": "0a49ca93-7359-42da-93a6-e453b32ce867",
+  "updatedAt": "2026-12-04T03:27:27.959Z",
+  "lastPublishedAt": "2026-12-04T03:27:27.959Z",
+  "lastVersionId": "c041ca21-2528-4d80-a2fc-81c7d147cfa0",
+  "lastDeploymentId": "a7ec266b-5761-432a-89e5-0f3a27b7ebb0",
   "assets": {
     "/audio/004-jingyan-test-004-mp3.mp3": {
       "hash": "6e41de8f8e42b9643d7f2a5bcc066aae",
@@ -3711,6 +3711,19 @@
         "path": "image/212-20.png"
       },
       "addedAt": "2026-12-03T11:36:34.974Z"
+    },
+    "/image/213-1370.png": {
+      "hash": "3120b7fe37a9ab6e8e155cfd28b4c52a",
+      "size": 1512409,
+      "sha256": "49872772c90fce73236dc746c00df936a2e79787c3983dfac631c663b0c13712",
+      "type": "image",
+      "mediaId": "image-000213",
+      "source": {
+        "repo": "JINGTING0714/jingyan-image-01",
+        "branch": "main",
+        "path": "image/213-1370.png"
+      },
+      "addedAt": "2026-12-04T03:27:22.385Z"
     }
   }
 }
