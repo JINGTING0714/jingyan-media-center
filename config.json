@@ -50,16 +50,16 @@
           "database": "data/image.json",
           "status": "data/status.json",
           "marker": "data/repository.json",
-          "sizeMB": 193.341,
-          "fileCount": 227,
+          "sizeMB": 193.913,
+          "fileCount": 228,
           "firstMediaId": "image-000002",
-          "lastMediaId": "image-000239",
+          "lastMediaId": "image-000240",
           "state": "active",
           "layout": "legacy-flat",
           "bucketSize": null,
           "createdAt": "2026-08-17T05:47:20.260Z",
           "sealedAt": null,
-          "updatedAt": "2026-12-04T22:38:03.070Z",
+          "updatedAt": "2026-12-05T00:01:10.380Z",
           "health": "healthy"
         },
         {
@@ -81,7 +81,7 @@
           "bucketSize": 1000,
           "createdAt": "2026-08-18T05:38:40.219Z",
           "sealedAt": null,
-          "updatedAt": "2026-12-04T22:37:45.525Z",
+          "updatedAt": "2026-12-05T00:00:52.796Z",
           "health": "healthy"
         }
       ],
@@ -185,7 +185,7 @@
     }
   },
   "counters": {
-    "image": 239,
+    "image": 240,
     "audio": 77,
     "video": 13
   },
