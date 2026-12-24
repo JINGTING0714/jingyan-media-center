@@ -96,16 +96,16 @@
           "database": "data/music.json",
           "status": "data/status.json",
           "marker": "data/repository.json",
-          "sizeMB": 697.607,
-          "fileCount": 76,
+          "sizeMB": 700.224,
+          "fileCount": 77,
           "firstMediaId": "music-000004",
-          "lastMediaId": "music-000079",
+          "lastMediaId": "music-000080",
           "state": "active",
           "layout": "legacy-flat",
           "bucketSize": null,
           "createdAt": "2026-08-17T05:34:30.105Z",
           "sealedAt": null,
-          "updatedAt": "2026-12-24T23:18:55.383Z",
+          "updatedAt": "2026-12-24T23:22:52.732Z",
           "health": "healthy"
         }
       ],
@@ -186,7 +186,7 @@
   },
   "counters": {
     "image": 248,
-    "audio": 79,
+    "audio": 80,
     "video": 14
   },
   "rename": {

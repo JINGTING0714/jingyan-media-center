@@ -2,10 +2,10 @@
   "version": 1,
   "worker": "jingyan-media-cdn",
   "baseURL": "https://jingyan-media-cdn.jingyancdn.workers.dev",
-  "updatedAt": "2026-12-24T23:18:51.919Z",
-  "lastPublishedAt": "2026-12-24T23:18:51.919Z",
-  "lastVersionId": "a9567893-5d34-4a06-984c-f75cdad8c5c1",
-  "lastDeploymentId": "0be09032-9f78-4310-8e8c-7347c29f3277",
+  "updatedAt": "2026-12-24T23:22:48.878Z",
+  "lastPublishedAt": "2026-12-24T23:22:48.878Z",
+  "lastVersionId": "ba302c3c-7fb5-4a0b-8956-2b9ac7a09ec8",
+  "lastDeploymentId": "9519e74d-ac46-4c80-afe5-f61ca02f6a74",
   "assets": {
     "/audio/004-jingyan-test-004-mp3.mp3": {
       "hash": "6e41de8f8e42b9643d7f2a5bcc066aae",
@@ -4218,6 +4218,19 @@
         "path": "music/079-66.mp3"
       },
       "addedAt": "2026-12-24T23:18:46.618Z"
+    },
+    "/audio/080-22.mp3": {
+      "hash": "c01662a8f605b73f683aa24a730d5d64",
+      "size": 2743439,
+      "sha256": "dee5ed2f592b7b5647a3fc0eb60da36306cf8237590ebdcb90157896feda857b",
+      "type": "audio",
+      "mediaId": "music-000080",
+      "source": {
+        "repo": "JINGTING0714/jingyan-media-01",
+        "branch": "main",
+        "path": "music/080-22.mp3"
+      },
+      "addedAt": "2026-12-24T23:22:43.214Z"
     }
   }
 }
